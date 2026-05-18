@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Earthquake Globe</title>
+    
+    <!-- Globe.gl library and its dependency Three.js -->
+    <script src="https://unpkg.com/three"></script>
+    <script src="https://unpkg.com/globe.gl"></script>
+    
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- UI Overlay (Glassmorphism design) -->
+    <div class="overlay">
+        <h1>Global Earthquake Tracker</h1>
+        <p>Live visualization of earthquakes (Magnitude 2.5+) over the past 30 days.</p>
+        <div class="stats">
+            <div>
+                <span id="eq-count">Loading...</span>
+                <label>Earthquakes Logged</label>
+            </div>
+            <div>
+                <span class="pulse-dot"></span>
+                <label>Live Data: USGS API</label>
+            </div>
+        </div>
+    </div>
+    <!-- Container for the 3D Globe -->
+    <div id="globe-container"></div>
+    <!-- Link to external JS -->
+    <script src="script.js"></script>
+</body>
+</html>
